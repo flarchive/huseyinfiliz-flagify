@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of huseyinfiliz/flagify.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/flagify) or the [upstream repository](https://github.com/huseyinfiliz/flagify).
 
-**0** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/huseyinfiliz-flagify/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.1`
+**2** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/huseyinfiliz-flagify/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `2.1.0` | 2026-12-28 | `^2.1` | [Browse](https://github.com/flarchive/huseyinfiliz-flagify/tree/archive/v2.1.0) |
+| `2.1.3` | 2027-01-02 | `^2.1` | [Browse](https://github.com/flarchive/huseyinfiliz-flagify/tree/archive/v2.1.3) |
 
 Catalog entry: [packages/huseyinfiliz-flagify.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-flagify.json)
 
